@@ -1,0 +1,114 @@
+
+platform_source/display/drivers/video/dkmd/dpu/azalea/dpu_display_effect.c | dpu_share_mem_probe -> mmap_dev_init
+1841: static int __init mmap_dev_init(void)
+1855: static int dpu_share_mem_probe(struct platform_device *pdev)
+1857: 	DPU_FB_DEBUG("[shmmap] dpu_share_mem_probe \n");
+1871: 	mmap_dev_init();
+1892: 	.probe = dpu_share_mem_probe,
+1908: 	ret = platform_driver_register(&this_driver);
+
+drivers/huawei_platform/nfc/cxd224x/cxd224x-i2c.c | cxd224x_probe -> init_wqueue
+126: static int __init init_wqueue(struct cxd224x_dev *cxd224x_dev)
+551: static int cxd224x_probe(struct i2c_client *client,
+684: 	if (init_wqueue(cxd224x_dev) != 0) {
+845: 	.probe = cxd224x_probe,
+863: 	return i2c_add_driver(&cxd224x_driver);
+869: 	i2c_del_driver(&cxd224x_driver);
+
+platform_source/smart/drivers/channels/flp/smart_ar.c | generic_ar_probe -> ar_init
+1451: static int __init ar_init(void)
+1565: static int generic_ar_probe(struct platform_device *pdev)
+1567: 	return ar_init();
+1589: 	.probe = generic_ar_probe,
+1597: 	return platform_driver_register(&generic_ar_platdrv);
+1602: 	platform_driver_unregister(&generic_ar_platdrv);
+
+platform_source/smart/drivers/channels/igs/igs_dev.c | igs_probe -> igs_dev_init
+1614: STATIC int __init igs_dev_init(struct platform_device *pdev)
+1744: static int igs_probe(struct platform_device *pdev)
+1753: 	return igs_dev_init(pdev);
+1884: 	.probe  = igs_probe,
+1891: 	return platform_driver_register(&igs_platdev);
+1896: 	platform_driver_unregister(&igs_platdev);
+
+platform_source/smart/drivers/channels/ble/ble_channel.c | generic_ble_probe -> ble_channel_register
+512: static int __init ble_channel_register(void)
+562: static int generic_ble_probe(struct platform_device *pdev)
+564: 	return ble_channel_register();
+587: 	.probe = generic_ble_probe,
+594: 	return platform_driver_register(&generic_ble_platdrv);
+599: 	platform_driver_unregister(&generic_ble_platdrv);
+
+platform_source/camera/drivers/media/native/igscam/igs_cam_dev.c | miniisp_probe -> swing_cam_dev_init
+407: static int __init swing_cam_dev_init(struct platform_device *pdev)
+850: static int miniisp_probe(struct platform_device *pdev)
+878: 	rc = swing_cam_dev_init(pdev);
+914: 	.probe  = miniisp_probe,
+921: 	return platform_driver_register(&g_swing_cam_platdev);
+927: 	platform_driver_unregister(&g_swing_cam_platdev);
+
+drivers/huawei_platform/hw_oled_spi/oled_spi_interface.c | oled_spi_drv -> oled_spidev_probe
+82: static s32 __init oled_spidev_probe(struct spi_device *spi)
+147: 	hwlog_info("oled_spidev_probe is over!\n");
+253: static struct spi_driver oled_spi_drv = {
+254: 	.probe  = oled_spidev_probe,
+273: 	ret = spi_register_driver(&oled_spi_drv);
+
+drivers/huawei_platform/hw_oled_spi/oled_spi_display.c | oledfb_driver -> oled_spi_disp_probe
+823: static s32 __init oled_spi_disp_probe(struct platform_device *pdev)
+1052: static struct platform_driver oledfb_driver = {
+1059: 	.probe  = oled_spi_disp_probe,
+1065: 	return platform_driver_register(&oledfb_driver);
+1070: 	platform_driver_unregister(&oledfb_driver);
+
+platform_source/cee/drivers/freqdump/loadmonitor/loadmonitor_media_kernel.c | media_dpm_driver -> media_dpm_probe
+133: static int __init media_dpm_probe(struct platform_device *pdev)
+169: struct platform_driver media_dpm_driver = {
+175: 	.probe = media_dpm_probe,
+
+platform_source/basicplatform/drivers/mfd/pmic_dcxo/pmic_dcxo_cali.c | pmic_dcxo_cali_driver -> pmic_dcxo_cali_probe
+132: static int __init pmic_dcxo_cali_probe(struct platform_device *pdev)
+170: static struct platform_driver pmic_dcxo_cali_driver = {
+171: 	.probe = pmic_dcxo_cali_probe,
+182: 	return platform_driver_register(&pmic_dcxo_cali_driver);
+187: 	platform_driver_unregister(&pmic_dcxo_cali_driver);
+
+platform_source/basicplatform/drivers/timekeeper/hisi_timekeeper.c | hisi_timekeeper_driver -> hisi_timekeeper_probe
+58: static int __init hisi_timekeeper_probe(struct platform_device *pdev)
+90: static struct platform_driver hisi_timekeeper_driver = {
+91: 	.probe = hisi_timekeeper_probe,
+102: 	ret = platform_driver_register(&hisi_timekeeper_driver);/*lint !e64 !e838*/
+
+platform_source/see/drivers/crypto_core/crypto_core.c | mspc_driver -> mspc_probe
+763: static int32_t __init mspc_probe(struct platform_device *pdev)
+831: static struct platform_driver mspc_driver = {
+832: 	.probe = mspc_probe,
+849: 	ret = platform_driver_register(&mspc_driver);
+858: 	platform_driver_unregister(&mspc_driver);
+
+platform_source/see/drivers/crypto_enhance/crypto_enhance.c | hieps_driver -> hieps_probe
+263:  * @brief      : hieps_probe : intialized hieps module.
+269: static int __init hieps_probe(struct platform_device *pdev)
+354: static struct platform_driver hieps_driver = {
+355: 	.probe = hieps_probe,
+371: 	ret = platform_driver_register(&hieps_driver);
+380: 	platform_driver_unregister(&hieps_driver);
+
+platform_source/smart/drivers/channels/igs/igs_dev.c | igs_platdev -> igs_remove
+1757: static int __exit igs_remove(struct platform_device *pdev)
+1877: static struct platform_driver igs_platdev = {
+1885: 	.remove = igs_remove,
+1891: 	return platform_driver_register(&igs_platdev);
+1896: 	platform_driver_unregister(&igs_platdev);
+
+platform_source/camera/drivers/media/native/igscam/igs_cam_dev.c | g_swing_cam_platdev -> miniisp_remove
+884: static int __exit miniisp_remove(struct platform_device *pdev)
+908: static struct platform_driver g_swing_cam_platdev = {
+915: 	.remove = miniisp_remove,
+921: 	return platform_driver_register(&g_swing_cam_platdev);
+927: 	platform_driver_unregister(&g_swing_cam_platdev);
+/tmp/mate40-kirin9000-hk416aaa/platform_source/cee/drivers/freqdump/neptune/media_monitor_k.c:144:static int __init media_dpm_probe(struct platform_device *pdev)
+/tmp/mate40-kirin9000-hk416aaa/platform_source/cee/drivers/freqdump/neptune/media_monitor_k.c:180:struct platform_driver media_dpm_driver = {
+/tmp/mate40-kirin9000-hk416aaa/platform_source/cee/drivers/freqdump/neptune/media_monitor_k.c:186:	.probe = media_dpm_probe,
+/tmp/mate40-kirin9000-hk416aaa/platform_source/cee/drivers/freqdump/neptune/loadmonitor_k.c:1016:	ret = platform_driver_register(&media_dpm_driver);
+/tmp/mate40-kirin9000-hk416aaa/platform_source/cee/drivers/freqdump/neptune/loadmonitor_k.c:1037:	(void)platform_driver_unregister(&media_dpm_driver);

@@ -1,0 +1,43 @@
+log_line	source_section	offset	source	target_section	target	category	source_evidence
+74	.text	0x24b0fc	buddy_track_map	.init.text	memblock_virt_alloc_try_nid_nopanic	boot-only-observed	mm/page_alloc.c:7429,7451 (__init free_area_init_node)
+80	.text	0x7234c8	dpu_share_mem_probe	.init.text	mmap_dev_init	probe-calls-init	platform_source/display/drivers/video/dkmd/dpu/azalea/dpu_display_effect.c:1841,1871,1892 (vbe variant also has the edge)
+86	.text	0xbbaf7c	mm_ion_reserve_area	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/of_mm_ion.c:194 (RESERVEDMEM_OF_DECLARE)
+92	.text	0xbbafc4	mm_ion_reserve_area	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/of_mm_ion.c:194 (RESERVEDMEM_OF_DECLARE)
+98	.text	0xbbc74c	mm_sec_cma_reserve	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112,140,143 (reserved memory)
+104	.text	0xbbc768	mm_sec_cma_reserve	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112,140,143 (reserved memory)
+110	.text	0xbbc780	mm_sec_cma_reserve	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112,140,143 (reserved memory)
+116	.text	0xbbc7bc	mm_sec_cma_reserve	.init.text	cma_init_reserved_mem	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112,140,143 (reserved memory)
+122	.text	0xbbc800	mm_sec_cma_reserve	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112,140,143 (reserved memory)
+128	.text	0xbbdefc	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+134	.text	0xbbdf80	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+140	.text	0xbbdfb0	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+146	.text	0xbbdfdc	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+152	.text	0xbbe008	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+158	.text	0xbbe034	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+164	.text	0xbbe078	smemheap_setup	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/mm/sec_alloc.c:112 (mm_sec_cma_reserve)
+170	.text	0xbbf4c8	mm_sec_cma_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/{ion_seccg_heap.c:136,139,142,ion_seccm_heap.c:108} (reserved memory)
+176	.text	0xbbf4f8	mm_sec_cma_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/{ion_seccg_heap.c:136,139,142,ion_seccm_heap.c:108} (reserved memory)
+182	.text	0xbbf52c	mm_sec_cma_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/{ion_seccg_heap.c:136,139,142,ion_seccm_heap.c:108} (reserved memory)
+188	.text	0xbbf544	mm_sec_cma_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/{ion_seccg_heap.c:136,139,142,ion_seccm_heap.c:108} (reserved memory)
+194	.text	0xbbf580	mm_sec_cma_set_up	.init.text	cma_init_reserved_mem	boot-only-observed	drivers/staging/android/ion/{ion_seccg_heap.c:136,139,142,ion_seccm_heap.c:108} (reserved memory)
+200	.text	0xbc1f44	mm_camera_pool_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/ion_dma_pool_heap.c:115 (reserved memory)
+206	.text	0xbc1f5c	mm_camera_pool_set_up	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/staging/android/ion/ion_dma_pool_heap.c:115 (reserved memory)
+212	.text	0xbc1f9c	mm_camera_pool_set_up	.init.text	cma_init_reserved_mem	boot-only-observed	drivers/staging/android/ion/ion_dma_pool_heap.c:115 (reserved memory)
+218	.text	0xf4b820	cxd224x_probe	.init.text	init_wqueue	probe-calls-init	drivers/huawei_platform/nfc/cxd224x/cxd224x-i2c.c:126,684,845
+224	.text	0x1011ab0	ddr_inspect_reserve_area	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/huawei_platform/rmeminspect/ddr_inspect_drv.c:123 (reserved memory)
+230	.text	0x1011af4	ddr_inspect_reserve_area	.init.text	of_get_flat_dt_prop	boot-only-observed	drivers/huawei_platform/rmeminspect/ddr_inspect_drv.c:123 (reserved memory)
+236	.text	0x159e7e8	get_device_platform	.init.text	of_flat_dt_get_machine_name	boot-only-observed	platform_source/basicplatform/drivers/mntn/blackbox/platform_ap/rdr_ap_adapter.c:1065,1091,2110
+242	.text	0x15ae310	cma_set_flag	.init.text	of_get_flat_dt_prop	boot-only-observed	kernel/dma/contiguous.c:404,441,457 (rmem_cma_setup) and ION reserved-memory callbacks
+248	.text	0x15e6364	generic_ar_probe	.init.text	ar_init	probe-calls-init	platform_source/smart/drivers/channels/flp/smart_ar.c:1451,1567,1589
+254	.text	0x15ee44c	igs_probe	.init.text	igs_dev_init	probe-calls-init	platform_source/smart/drivers/channels/igs/igs_dev.c:1614,1753,1884
+260	.text	0x15ef458	generic_ble_probe	.init.text	ble_channel_register	probe-calls-init	platform_source/smart/drivers/channels/ble/ble_channel.c:512,564,587
+266	.text	0x16b61d8	miniisp_probe	.init.text	swing_cam_dev_init	probe-calls-init	platform_source/camera/drivers/media/native/igscam/igs_cam_dev.c:407,878,914
+272	.data	0x4fb7f8	oled_spi_drv	.init.text	oled_spidev_probe	probe-pointer-to-init	drivers/huawei_platform/hw_oled_spi/oled_spi_interface.c:82,254
+279	.data	0x4fb928	oledfb_driver	.init.text	oled_spi_disp_probe	probe-pointer-to-init	drivers/huawei_platform/hw_oled_spi/oled_spi_display.c:823,1059
+286	.data	0x563618	media_dpm_driver	.init.text	media_dpm_probe	probe-pointer-to-init	platform_source/cee/drivers/freqdump/loadmonitor/loadmonitor_media_kernel.c:133,175 (reviewed variants in source trace)
+293	.data	0x566930	pmic_dcxo_cali_driver	.init.text	pmic_dcxo_cali_probe	probe-pointer-to-init	platform_source/basicplatform/drivers/mfd/pmic_dcxo/pmic_dcxo_cali.c:132,171
+300	.data	0x57fc10	hisi_timekeeper_driver	.init.text	hisi_timekeeper_probe	probe-pointer-to-init	platform_source/basicplatform/drivers/timekeeper/hisi_timekeeper.c:58,90,91,102
+307	.data	0x5811a0	mspc_driver	.init.text	mspc_probe	probe-pointer-to-init	platform_source/see/drivers/crypto_core/crypto_core.c:763,832
+314	.data	0x581550	hieps_driver	.init.text	hieps_probe	probe-pointer-to-init	platform_source/see/drivers/crypto_enhance/crypto_enhance.c:269,355
+321	.data	0x582450	igs_platdev	.exit.text	igs_remove	remove-pointer-to-exit	platform_source/smart/drivers/channels/igs/igs_dev.c:1757,1885
+328	.data	0x58d2a0	g_swing_cam_platdev	.exit.text	miniisp_remove	remove-pointer-to-exit	platform_source/camera/drivers/media/native/igscam/igs_cam_dev.c:884,915

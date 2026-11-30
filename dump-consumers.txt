@@ -1,0 +1,16 @@
+block/built-in.a:blk-exec.o:                  U mas_blk_dump_request
+drivers/built-in.a:scsi/scsi_lib.o:                  U blk_mq_tagset_dump_register
+drivers/built-in.a:scsi/scsi_lib.o:                  U mas_blk_dump_unistore
+drivers/built-in.a:scsi/scsi_scan.o:                  U blk_queue_dump_register
+drivers/built-in.a:scsi/ufs/ufshcd.o:                  U mas_blk_dump_unistore
+drivers/built-in.a:mmc/core/block.o:                  U blk_queue_dump_register
+platform_source/built-in.a:basicplatform/block/mas_blk_core.o:                  U mas_blk_dump_init
+platform_source/built-in.a:basicplatform/block/mas_blk_core.o:                  U mas_blk_dump_lld_status
+platform_source/built-in.a:basicplatform/block/mas_blk_core.o:                  U mas_blk_dump_queue_status2
+platform_source/built-in.a:basicplatform/block/mas_blk_core.o:                  U mas_blk_dump_register_queue
+platform_source/built-in.a:basicplatform/block/mas_blk_core.o:                  U mas_blk_dump_unregister_queue
+platform_source/built-in.a:basicplatform/block/mas_blk_dump.o:                  U __cfi_mas_blk_panic_notify
+platform_source/built-in.a:basicplatform/block/mas_blk_latency.o:                  U mas_blk_dump_bio
+platform_source/built-in.a:basicplatform/block/mas_blk_latency.o:                  U mas_blk_dump_queue_status
+platform_source/built-in.a:basicplatform/block/mas_blk_iosched_ufs_mq.o:                  U mas_blk_dump_request
+platform_source/built-in.a:basicplatform/block/mas_blk_dump_interface.o:                  U mas_blk_panic_notify

@@ -1,0 +1,42 @@
+170c9e979789b1078c1ecdf3816a1766334998fd
+drivers/mmc/core/block.c:2592:			blk_queue_dump_register(md->queue.queue, card->cmdq_init ? mmc_blk_cmdq_dump_status : NULL);
+drivers/mmc/core/block.c:2594:			blk_queue_dump_register(md->queue.queue, NULL);
+drivers/mmc/core/block.c:2604:			blk_queue_dump_register(md->queue.queue, mmc_blk_sd_dump_status);
+drivers/scsi/scsi_scan.c:313:		blk_queue_dump_register(sdev->request_queue, NULL);
+drivers/scsi/scsi_lib.c:744:		mas_blk_dump_unistore(q, "100E");
+drivers/scsi/scsi_lib.c:2229:	blk_mq_tagset_dump_register(&shost->tag_set,
+block/blk-exec.c:106:		mas_blk_dump_request(rq, BLK_DUMP_WARNING);
+block/blk-core.c:408:	mas_blk_cleanup_queue(q);
+block/blk-core.c:1906:	mas_blk_dev_init();
+block/blk-mq.c:3570:	mas_blk_mq_init_allocated_queue(q);
+drivers/scsi/ufs/ufshcd.c:8279:		mas_blk_dump_unistore(hba->sdev_ufs_device->request_queue, "DORESET");
+drivers/scsi/ufs/ufshcd.c:9207:	mas_blk_dump_unistore(hba->sdev_ufs_device->request_queue, "DEVICERESET");
+drivers/scsi/ufs/ufshcd.c:9796:	mas_blk_dump_unistore(hba->sdev_ufs_device->request_queue, "HOSTRESET");
+platform_source/basicplatform/block/mas_blk_core.S:2247:mas_blk_sq_init_allocated_queue:        // @mas_blk_sq_init_allocated_queue
+platform_source/basicplatform/block/mas_blk_core.S:2266:	bl	mas_blk_dump_register_queue
+platform_source/basicplatform/block/mas_blk_core.S:2305:mas_blk_mq_init_allocated_queue:        // @mas_blk_mq_init_allocated_queue
+platform_source/basicplatform/block/mas_blk_core.S:2385:	bl	mas_blk_dump_register_queue
+platform_source/basicplatform/block/mas_blk_core.S:2533:mas_blk_cleanup_queue:                  // @mas_blk_cleanup_queue
+platform_source/basicplatform/block/mas_blk_core.S:2550:	bl	mas_blk_dump_unregister_queue
+platform_source/basicplatform/block/mas_blk_core.S:2652:mas_blk_dev_init:                       // @mas_blk_dev_init
+platform_source/basicplatform/block/mas_blk_core.S:2664:	bl	mas_blk_dump_init
+platform_source/basicplatform/block/mas_blk_core.S:2652:mas_blk_dev_init:                       // @mas_blk_dev_init
+platform_source/basicplatform/block/mas_blk_core.S:3818:	bl	mas_blk_dump_lld_status
+platform_source/basicplatform/block/mas_blk_core.S:2652:mas_blk_dev_init:                       // @mas_blk_dev_init
+platform_source/basicplatform/block/mas_blk_core.S:3829:	bl	mas_blk_dump_queue_status2
+platform_source/basicplatform/block/mas_blk_latency.S:690:mas_blk_latency_bio_endio_func:         // @mas_blk_latency_bio_endio_func
+platform_source/basicplatform/block/mas_blk_latency.S:989:	bl	mas_blk_dump_bio
+platform_source/basicplatform/block/mas_blk_latency.S:690:mas_blk_latency_bio_endio_func:         // @mas_blk_latency_bio_endio_func
+platform_source/basicplatform/block/mas_blk_latency.S:994:	bl	mas_blk_dump_queue_status
+platform_source/basicplatform/block/mas_blk_latency.S:1233:mas_blk_latency_check_timer_expire:     // @mas_blk_latency_check_timer_expire
+platform_source/basicplatform/block/mas_blk_latency.S:1352:	bl	mas_blk_dump_bio
+platform_source/basicplatform/block/mas_blk_latency.S:1233:mas_blk_latency_check_timer_expire:     // @mas_blk_latency_check_timer_expire
+platform_source/basicplatform/block/mas_blk_latency.S:1357:	bl	mas_blk_dump_queue_status
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3380:ufs_mq_dump_request:                    // @ufs_mq_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3554:	bl	mas_blk_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3380:ufs_mq_dump_request:                    // @ufs_mq_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3620:	bl	mas_blk_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3380:ufs_mq_dump_request:                    // @ufs_mq_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3690:	bl	mas_blk_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3380:ufs_mq_dump_request:                    // @ufs_mq_dump_request
+platform_source/basicplatform/block/mas_blk_iosched_ufs_mq.S:3770:	bl	mas_blk_dump_request
