@@ -1,0 +1,347 @@
+expr: warning: '^[0-9]\+$': using '^' as the first character
+of a basic regular expression is not portable; it is ignored
+/work/source/drivers/hwnet/waudio/Makefile:9: waudio not honghu platform
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+/work/source/drivers/platform_drivers/../hisi/modem/oam/lt/acore/Makefile:76: 
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+cust MODEM_CHR_INUSER is not true
+/work/source/drivers/connectivity/hi11xx/hi1105/platform/hi1105_comm_defconfig:36: hisi built-in no
+/work/source/drivers/connectivity/hi11xx/hi1105/platform//110x.mk:48: defconfig: /work/source/drivers/connectivity/hi11xx/hi1105/platform/plat_1105_default_defconfig
+/work/source/drivers/connectivity/hi11xx/hi1105/platform//110x.mk:287: HI110X_VER_COMMIT_ID: 
+/work/source/drivers/connectivity/hi11xx/hi1105/platform//110x.mk:288: HI110X_VER_COMMIT_TIME: 
+/work/source/drivers/connectivity/hi11xx/hi1105/platform//110x.mk:289: HI110X_VERSION: 
+/work/source/drivers/connectivity/hi11xx/hi1105/wifi/Makefile:7: HI110X_DRIVER_BUILTIN_PATH drivers/connectivity/hi11xx
+/work/source/drivers/connectivity/hi11xx/hi1105/platform/hi1105_comm_defconfig:36: hisi built-in no
+/work/source/drivers/connectivity/hi11xx/hi1105/wifi/Makefile:49: defconfig: /work/source/drivers/connectivity/hi11xx/hi1105/wifi/wifi_1105_default_defconfig
+
+platform = baltimore
+product_type =
+ERROR:root:cee interface check pass!
+ERROR:root:basicplatform interface check pass!
+ERROR:root:see interface check pass!
+ERROR:root:smart interface check pass!
+ERROR:root:audio interface check pass!
+ERROR:root:camera interface check pass!
+ERROR:root:display interface check pass!
+ERROR:root:isp interface check pass!
+WARNING: modpost: vmlinux.o(.text+0x24b0fc): Section mismatch in reference from the function buddy_track_map() to the function .init.text:memblock_virt_alloc_try_nid_nopanic()
+The function buddy_track_map() references
+the function __init memblock_virt_alloc_try_nid_nopanic().
+This is often because buddy_track_map lacks a __init 
+annotation or the annotation of memblock_virt_alloc_try_nid_nopanic is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x7234c8): Section mismatch in reference from the function dpu_share_mem_probe() to the function .init.text:mmap_dev_init()
+The function dpu_share_mem_probe() references
+the function __init mmap_dev_init().
+This is often because dpu_share_mem_probe lacks a __init 
+annotation or the annotation of mmap_dev_init is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbaf7c): Section mismatch in reference from the function mm_ion_reserve_area() to the function .init.text:of_get_flat_dt_prop()
+The function mm_ion_reserve_area() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_ion_reserve_area lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbafc4): Section mismatch in reference from the function mm_ion_reserve_area() to the function .init.text:of_get_flat_dt_prop()
+The function mm_ion_reserve_area() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_ion_reserve_area lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbc74c): Section mismatch in reference from the function mm_sec_cma_reserve() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_reserve() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_reserve lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbc768): Section mismatch in reference from the function mm_sec_cma_reserve() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_reserve() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_reserve lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbc780): Section mismatch in reference from the function mm_sec_cma_reserve() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_reserve() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_reserve lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbc7bc): Section mismatch in reference from the function mm_sec_cma_reserve() to the function .init.text:cma_init_reserved_mem()
+The function mm_sec_cma_reserve() references
+the function __init cma_init_reserved_mem().
+This is often because mm_sec_cma_reserve lacks a __init 
+annotation or the annotation of cma_init_reserved_mem is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbc800): Section mismatch in reference from the function mm_sec_cma_reserve() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_reserve() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_reserve lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbdefc): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbdf80): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbdfb0): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbdfdc): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbe008): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbe034): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbe078): Section mismatch in reference from the function smemheap_setup() to the function .init.text:of_get_flat_dt_prop()
+The function smemheap_setup() references
+the function __init of_get_flat_dt_prop().
+This is often because smemheap_setup lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbf4c8): Section mismatch in reference from the function mm_sec_cma_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbf4f8): Section mismatch in reference from the function mm_sec_cma_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbf52c): Section mismatch in reference from the function mm_sec_cma_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbf544): Section mismatch in reference from the function mm_sec_cma_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_sec_cma_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_sec_cma_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbbf580): Section mismatch in reference from the function mm_sec_cma_set_up() to the function .init.text:cma_init_reserved_mem()
+The function mm_sec_cma_set_up() references
+the function __init cma_init_reserved_mem().
+This is often because mm_sec_cma_set_up lacks a __init 
+annotation or the annotation of cma_init_reserved_mem is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbc1f44): Section mismatch in reference from the function mm_camera_pool_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_camera_pool_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_camera_pool_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbc1f5c): Section mismatch in reference from the function mm_camera_pool_set_up() to the function .init.text:of_get_flat_dt_prop()
+The function mm_camera_pool_set_up() references
+the function __init of_get_flat_dt_prop().
+This is often because mm_camera_pool_set_up lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xbc1f9c): Section mismatch in reference from the function mm_camera_pool_set_up() to the function .init.text:cma_init_reserved_mem()
+The function mm_camera_pool_set_up() references
+the function __init cma_init_reserved_mem().
+This is often because mm_camera_pool_set_up lacks a __init 
+annotation or the annotation of cma_init_reserved_mem is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0xf4b820): Section mismatch in reference from the function cxd224x_probe() to the function .init.text:init_wqueue()
+The function cxd224x_probe() references
+the function __init init_wqueue().
+This is often because cxd224x_probe lacks a __init 
+annotation or the annotation of init_wqueue is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x1011ab0): Section mismatch in reference from the function ddr_inspect_reserve_area() to the function .init.text:of_get_flat_dt_prop()
+The function ddr_inspect_reserve_area() references
+the function __init of_get_flat_dt_prop().
+This is often because ddr_inspect_reserve_area lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x1011af4): Section mismatch in reference from the function ddr_inspect_reserve_area() to the function .init.text:of_get_flat_dt_prop()
+The function ddr_inspect_reserve_area() references
+the function __init of_get_flat_dt_prop().
+This is often because ddr_inspect_reserve_area lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x159e7e8): Section mismatch in reference from the function get_device_platform() to the function .init.text:of_flat_dt_get_machine_name()
+The function get_device_platform() references
+the function __init of_flat_dt_get_machine_name().
+This is often because get_device_platform lacks a __init 
+annotation or the annotation of of_flat_dt_get_machine_name is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x15ae310): Section mismatch in reference from the function cma_set_flag() to the function .init.text:of_get_flat_dt_prop()
+The function cma_set_flag() references
+the function __init of_get_flat_dt_prop().
+This is often because cma_set_flag lacks a __init 
+annotation or the annotation of of_get_flat_dt_prop is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x15e6364): Section mismatch in reference from the function generic_ar_probe() to the function .init.text:ar_init()
+The function generic_ar_probe() references
+the function __init ar_init().
+This is often because generic_ar_probe lacks a __init 
+annotation or the annotation of ar_init is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x15ee44c): Section mismatch in reference from the function igs_probe() to the function .init.text:igs_dev_init()
+The function igs_probe() references
+the function __init igs_dev_init().
+This is often because igs_probe lacks a __init 
+annotation or the annotation of igs_dev_init is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x15ef458): Section mismatch in reference from the function generic_ble_probe() to the function .init.text:ble_channel_register()
+The function generic_ble_probe() references
+the function __init ble_channel_register().
+This is often because generic_ble_probe lacks a __init 
+annotation or the annotation of ble_channel_register is wrong.
+
+WARNING: modpost: vmlinux.o(.text+0x16b61d8): Section mismatch in reference from the function miniisp_probe() to the function .init.text:swing_cam_dev_init()
+The function miniisp_probe() references
+the function __init swing_cam_dev_init().
+This is often because miniisp_probe lacks a __init 
+annotation or the annotation of swing_cam_dev_init is wrong.
+
+WARNING: modpost: vmlinux.o(.data+0x4fb7f8): Section mismatch in reference from the variable oled_spi_drv to the function .init.text:oled_spidev_probe()
+The variable oled_spi_drv references
+the function __init oled_spidev_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x4fb928): Section mismatch in reference from the variable oledfb_driver to the function .init.text:oled_spi_disp_probe()
+The variable oledfb_driver references
+the function __init oled_spi_disp_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x563618): Section mismatch in reference from the variable media_dpm_driver to the function .init.text:media_dpm_probe()
+The variable media_dpm_driver references
+the function __init media_dpm_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x566930): Section mismatch in reference from the variable pmic_dcxo_cali_driver to the function .init.text:pmic_dcxo_cali_probe()
+The variable pmic_dcxo_cali_driver references
+the function __init pmic_dcxo_cali_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x57fc10): Section mismatch in reference from the variable hisi_timekeeper_driver to the function .init.text:hisi_timekeeper_probe()
+The variable hisi_timekeeper_driver references
+the function __init hisi_timekeeper_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x5811a0): Section mismatch in reference from the variable mspc_driver to the function .init.text:mspc_probe()
+The variable mspc_driver references
+the function __init mspc_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x581550): Section mismatch in reference from the variable hieps_driver to the function .init.text:hieps_probe()
+The variable hieps_driver references
+the function __init hieps_probe()
+If the reference is valid then annotate the
+variable with __init* or __refdata (see linux/init.h) or name the variable:
+*_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x582450): Section mismatch in reference from the variable igs_platdev to the function .exit.text:igs_remove()
+The variable igs_platdev references
+the function __exit igs_remove()
+If the reference is valid then annotate the
+variable with __exit* (see linux/init.h) or name the variable:
+*driver, *_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+WARNING: modpost: vmlinux.o(.data+0x58d2a0): Section mismatch in reference from the variable g_swing_cam_platdev to the function .exit.text:miniisp_remove()
+The variable g_swing_cam_platdev references
+the function __exit miniisp_remove()
+If the reference is valid then annotate the
+variable with __exit* (see linux/init.h) or name the variable:
+*driver, *_template, *_timer, *_sht, *_ops, *_probe, *_probe_one, *_console
+
+ld.lld: error: undefined symbol: __stack_chk_guard
+>>> referenced by mas_blk_dump.c:281 (/mnt/disk/jenkins/ci/workspace/chipset_pipeline_release/opensource/component_code/vendor/huawei/extra/build/build_script/kirin_kernel_release/kernel/platform_source/basicplatform/block/mas_blk_dump.c:281)
+>>>               basicplatform/block/mas_blk_dump.o:(mas_blk_dump_request) in archive platform_source/built-in.a
+>>> referenced by mas_blk_dump.c:281 (/mnt/disk/jenkins/ci/workspace/chipset_pipeline_release/opensource/component_code/vendor/huawei/extra/build/build_script/kirin_kernel_release/kernel/platform_source/basicplatform/block/mas_blk_dump.c:281)
+>>>               basicplatform/block/mas_blk_dump.o:(mas_blk_dump_request) in archive platform_source/built-in.a
+>>> referenced by mas_blk_dump.c:0 (/mnt/disk/jenkins/ci/workspace/chipset_pipeline_release/opensource/component_code/vendor/huawei/extra/build/build_script/kirin_kernel_release/kernel/platform_source/basicplatform/block/mas_blk_dump.c:0)
+>>>               basicplatform/block/mas_blk_dump.o:(mas_blk_dump_request) in archive platform_source/built-in.a
+>>> referenced 13 more times
+
+ld.lld: warning: platform_source/built-in.a(basicplatform/drivers/clk/extreme/dvfs/hw-peri-dvs.o):(__perivolt_of_table) is being placed in '__perivolt_of_table'
+make[1]: *** [/work/source/Makefile:1359: vmlinux] Error 1
+make: *** [Makefile:195: __sub-make] Error 2
+make: Target 'vmlinux' not remade because of errors.
