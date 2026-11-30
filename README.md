@@ -1,3 +1,14 @@
+
+
+## 从这里接手
+
+- [公开接续指南](PUBLIC_RESUME.md)说明项目进度、当前阻塞和恢复研究的条件。
+- [构建复现指南](BUILD_REPRODUCTION.md)列出固定源码版本、补丁顺序、构建环境和证据核对步骤。
+- [研究资料索引](RESEARCH_INDEX.md)串联 ESPE、最终链接、MAS 和运行时告警。
+- [研究接续材料 ZIP](mate40-research-handoff.zip)与 [SHA-256](mate40-research-handoff.zip.sha256)。
+- [构建复现证据 ZIP](mate40-reproduction-evidence.zip)与 [SHA-256](mate40-reproduction-evidence.zip.sha256)。
+
+已记录候选内核的最终链接失败。从全新环境完整复现仍未验证，目前没有可用的真机镜像。
 # Mate 40 Pro Kernel Port Research
 
 面向 Huawei Mate 40 Pro NOH-AN00（Kirin 9000）的 Linux/OpenHarmony 移植研究。候选内核已到最终链接，仍有 MAS 栈保护 ABI 阻塞。尚无可运行的真机镜像。
